@@ -2,5 +2,5 @@ streamlit
 pandas
 altair
 openpyxl
-vl-convert-python
-
+matplotlib
+matplotlib-fontja
